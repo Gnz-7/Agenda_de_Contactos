@@ -1,0 +1,27 @@
+{%extends 'layout/base.html'%}
+
+{%block 'title'%}Contactos{%endblock%}
+
+{%block 'content'%}
+
+<h1>Contactos</h1>
+<hr>
+
+{%include 'contacto/parciales/buscador.html'%}
+
+<span class="botones"><a href="{%url 'contacto'%}">Ver todo</a> <a href="{%url 'añadir'%}">Añadir</a></span>
+
+<ul class="lista">
+    {%for i in contactos%}
+    <li>{{i.nombre}} 
+        <span>
+            <a href="{% url 'ver' i.id %}" class="btn ver">Ver</a>
+            <a href="{% url 'borrar' i.id %}" class="btn borrar">Borrar</a>
+            <a href="{% url 'editar' i.id %}" class="btn editar">Editar</a>
+        </span>
+    
+    </li>
+    {%endfor%}
+</ul>
+{%endblock%}
+

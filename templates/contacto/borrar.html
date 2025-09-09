@@ -1,0 +1,17 @@
+{%extends 'layout/base.html'%}
+
+{%block 'title'%}Contactos{%endblock%}
+
+{%block 'content'%}
+
+    <h1>¿Seguro quieres Borrar a {{nombre}}? </h1>
+    <hr>
+    <br>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+        <input type="submit" name="confirmar" value="Sí" class="boton confirmar">
+        <input type="submit" name="cancelar" value="No" class="boton cancelar">
+    </form>
+
+{%endblock%}

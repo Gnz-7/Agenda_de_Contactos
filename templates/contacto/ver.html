@@ -1,0 +1,21 @@
+{%extends 'layout/base.html'%}
+
+{%block 'title'%}Contactos{%endblock%}
+
+{%block 'content'%}
+
+    <h1>Datos de {{nombre}}</h1>
+    <hr>
+    <br>
+
+    <span class="botones"><a href="{%url 'contacto'%}">Volver</a></span>
+    <ul class="lista">
+        <li><b>Nombre:</b> {{vista.nombre}}</li>
+        <li><b>Apellido:</b> {{vista.apellido}}</li>
+        <li><b>Tel1:</b> {{vista.tel1}}</li>
+        <li><b>Tel2:</b> {{vista.tel2}}</li>
+        <li><b>Compañia:</b> {{vista.compañia}}</li>
+        <li><b>Fecha:</b> {{vista.fecha_inclusion}}</li>
+    </ul>
+
+{%endblock%}

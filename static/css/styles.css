@@ -1,0 +1,180 @@
+:root{
+    --color-primary: #2ea3f2;
+    /* --color-secondary: ; */
+    --color-text: #666;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--color-text);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 80px;
+    background-color: var(--color-primary);
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90vw;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    padding: 10px;
+}
+
+nav ul li a:hover {
+    color: var(--color-text);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    margin: 50px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.lista{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--color-text);
+    border-radius: 10px;
+    width: 50%;
+    list-style-type: none;
+}
+
+.lista li {
+    padding: 15px;
+    width: 100%;
+    border-bottom: 1px solid var(--color-text);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.ver{
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.ver:hover{
+    background-color: white;
+    color: var(--color-primary);
+}
+
+.editar{
+    background-color: #ffce00;
+    color: white;
+}
+
+.editar:hover{
+    background-color: white;
+    color: #ffce00;
+}
+
+.borrar{
+    background-color: #a10e2e;
+    color: white;
+}
+
+.borrar:hover{
+    background-color: white;
+    color: #a10e2e;
+}
+
+.buscar {
+    margin: 20px;
+    width: 50%;
+}
+
+.buscar-bar {
+    padding: 5px;
+    width: 80%;
+}
+
+.btn-buscar{
+    width: 19%;
+    background-color: var(--color-primary);
+    color: white;
+    outline: none;
+    border: 0;
+    box-shadow: 0;
+    cursor: pointer;
+}
+
+.btn-buscar:hover{
+    background-color: white;
+    color: var(--color-primary);
+}
+
+.botones a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4a90e2;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.botones a:hover {
+    background-color: #357ABD;
+    transform: scale(1.05);
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 10px;  
+    margin-bottom: 15px;
+}
+
+.boton {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.confirmar {
+    background-color: #e74c3c;
+    color: white;
+}
+
+.confirmar:hover {
+    background-color: #c0392b;
+}
+
+.cancelar {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.cancelar:hover {
+    background-color: #7f8c8d;
+}

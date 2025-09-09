@@ -1,0 +1,27 @@
+{%extends 'layout/base.html'%}
+
+{%block 'title'%}Contactos{%endblock%}
+
+{%block 'styles'%}
+    {%load static%}
+    <link rel="stylesheet" href="{% static 'css/forms.css' %}">
+{%endblock%}
+
+
+
+{%block 'content'%}
+    <h1>Añadir Contacto</h1>
+    <hr>
+    <br>
+    <span class="botones"><a href="{%url 'contacto'%}">Volver</a></span>
+    <form action="" method="POST">
+        {%csrf_token%}
+        <table>
+            {{datos.as_table}}
+        </table>
+        <br>
+        <div class="div">
+            <input type="submit" value="Enviar" class="boton">
+        </div>
+    </form>
+{%endblock%}
